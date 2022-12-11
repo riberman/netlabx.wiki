@@ -7,7 +7,9 @@ a imagem abaixo ilustra a configuração:
 ![MnlVlqjkzbdU](https://user-images.githubusercontent.com/19822650/206930394-c7e4b071-4a7b-4b81-bec6-8af3371a8e1f.png)  
   
 ### Pasta icons
-A pasta icon serve para adicionar todas as imagens utilizadas na ferramenta, caso necessário adicionar equipamentos e ilustrações diferentes, basta adicionalas na pasta **icons** e chamar o seu respectivo arquivo na configuração do devices.conf
+A pasta icon serve para adicionar todas as imagens utilizadas na ferramenta, caso necessário adicionar equipamentos e ilustrações diferentes, basta adicionalas na pasta **icons** e chamar o seu respectivo arquivo na configuração do devices.conf  
+
+### Descritivo do arquivo de configuração
 
 **id:** Numeração para iteração e diferenciação de cada equipamento, necessáriamente deve ser diferente para cada quipamento.  
 **logo:** Caminho para o icone do equipamento a ser exibido no menu e no laboratório.  
