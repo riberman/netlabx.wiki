@@ -1,4 +1,4 @@
-Bem vindo ao NetLabX wiki!
+### Bem vindo ao NetLabX wiki!
 
 Com o crescimento da rede mundial de computadores e a sua utilização, torna-se necessário
 estudos e abstrações de conceitos utilizados na área. Dessa forma surge grande demanda
@@ -18,5 +18,7 @@ realizadas no curso de tecnologia em sistemas para Internet, no campus Guarapuav
 versidade Tecnológica Federal do Paraná, constatou-se a carência de um ambiente visualmente
 intuitivo e de simples configuração, onde qualquer acadêmico ou professor possa realizar suas
 simulações e testes, sem demandar tempo excedente na criação desse ambiente.  
+
+### Página inicial do projeto:
 
 ![principal](https://user-images.githubusercontent.com/19822650/206928806-51deafe3-22d2-4c93-b797-c651b15f1e49.png)
