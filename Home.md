@@ -17,4 +17,6 @@ reduzidos, e sua configuração pode ser realizada de forma automatizada. Em ati
 realizadas no curso de tecnologia em sistemas para Internet, no campus Guarapuava da Uni-
 versidade Tecnológica Federal do Paraná, constatou-se a carência de um ambiente visualmente
 intuitivo e de simples configuração, onde qualquer acadêmico ou professor possa realizar suas
-simulações e testes, sem demandar tempo excedente na criação desse ambiente.
+simulações e testes, sem demandar tempo excedente na criação desse ambiente.  
+
+![principal](https://user-images.githubusercontent.com/19822650/206928806-51deafe3-22d2-4c93-b797-c651b15f1e49.png)
