@@ -21,4 +21,4 @@ Após criar o virtualenv e baixar as dependencias basta acessar o virtualenv nor
 
 Para verificar se o seu terminal já esta utilizando o venv, no terminal é apresentado desta maneira:
 
-`(<env_name>) $`
+`(<env_name>) usuario@nome-computador ~/caminho-da-pasta $`
