@@ -1,6 +1,6 @@
 ### Ambiente de Desenvolvimento:
 
-Para compilação do projeto utilizamos o virtualenv, facilitando assim o download das dependencias necessárias.
+Para execução do projeto utilizamos o virtualenv, facilitando assim o download das dependencias necessárias.
 Primeiramente instalar o virtualenv em seu equipamento, utilizando pip, ou snap a sua escolha, após a instalação basta seguir o passo a passo.
 
 ### Criar um novo virtualenv
